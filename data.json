@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-11-28 23:24",
+ "updated": "2026-11-29 05:48",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 2,
    "record": "7-2",
    "last5": [
@@ -1008,7 +1008,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
+   "league_logo": "logos/cc3eb03ee169.png",
    "rank": 6,
    "record": "5-3",
    "last5": [
@@ -3441,7 +3441,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 10,
    "record": "4-5",
    "last5": [
@@ -5184,7 +5184,7 @@
    "name": "Geneva Lions",
    "logo": "logos/6d70f4af8b87.png",
    "league": "SB League",
-   "league_logo": "logos/84ba8e573800.png",
+   "league_logo": "logos/aa275f58a5d2.png",
    "rank": 1,
    "record": "9-0",
    "last5": [
@@ -6161,7 +6161,7 @@
    "name": "Fribourg Olympic",
    "logo": "logos/87c0ce08f7ac.png",
    "league": "SB League",
-   "league_logo": "logos/84ba8e573800.png",
+   "league_logo": "logos/aa275f58a5d2.png",
    "rank": 3,
    "record": "7-2",
    "last5": [
