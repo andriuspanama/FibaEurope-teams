@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-04 09:30",
+ "updated": "2026-12-04 20:22",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -552,7 +552,7 @@
    "name": "Opava",
    "logo": "logos/2b9d2314db05.png",
    "league": "NBL",
-   "league_logo": "logos/50067aa1be3f.png",
+   "league_logo": "logos/d187bee6c341.png",
    "rank": 9,
    "record": "4-10",
    "last5": [
@@ -741,9 +741,18 @@
    "logo": "logos/fd0c0922151f.png",
    "league": "Superleague",
    "league_logo": "logos/b07974095eca.png",
-   "rank": 7,
-   "record": "3-2",
+   "rank": 5,
+   "record": "4-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "85:83",
+     "opponent": "Orbi",
+     "venue": "H",
+     "date": "04.12. 14:30",
+     "pf": 85,
+     "pa": 83
+    },
     {
      "wl": "L",
      "score": "85:108",
@@ -779,18 +788,18 @@
      "date": "10.10. 11:00",
      "pf": 75,
      "pa": 70
-    },
-    {
-     "wl": "W",
-     "score": "80:77",
-     "opponent": "Kutaisi",
-     "venue": "H",
-     "date": "02.10. 14:30",
-     "pf": 80,
-     "pa": 77
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "85:83",
+     "opponent": "Orbi",
+     "venue": "H",
+     "date": "04.12. 14:30",
+     "pf": 85,
+     "pa": 83
+    },
     {
      "wl": "L",
      "score": "85:108",
@@ -838,8 +847,8 @@
     }
    ],
    "next": {
-    "date": "04.12. 14:30",
-    "opponent": "Orbi"
+    "date": "12.12. 15:00",
+    "opponent": "Rustavi"
    },
    "note": ""
   },
@@ -1124,7 +1133,7 @@
    "name": "Zielona Gora",
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
-   "league_logo": "logos/e38c6600f3ac.png",
+   "league_logo": "logos/11d67384a2ea.png",
    "rank": 10,
    "record": "4-4",
    "last5": [
@@ -1412,8 +1421,17 @@
    "league": "Extraliga",
    "league_logo": "logos/e2f53afac3df.png",
    "rank": 2,
-   "record": "9-0",
+   "record": "9-1",
    "last5": [
+    {
+     "wl": "L",
+     "score": "84:77",
+     "opponent": "Slovan Bratislava",
+     "venue": "A",
+     "date": "04.12. 17:00",
+     "pf": 77,
+     "pa": 84
+    },
     {
      "wl": "W",
      "score": "92:88",
@@ -1449,18 +1467,18 @@
      "date": "24.10. 16:00",
      "pf": 85,
      "pa": 73
-    },
-    {
-     "wl": "W",
-     "score": "98:84",
-     "opponent": "Spisski Rytieri",
-     "venue": "H",
-     "date": "18.10. 16:00",
-     "pf": 98,
-     "pa": 84
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "84:77",
+     "opponent": "Slovan Bratislava",
+     "venue": "A",
+     "date": "04.12. 17:00",
+     "pf": 77,
+     "pa": 84
+    },
     {
      "wl": "W",
      "score": "92:88",
@@ -1544,8 +1562,8 @@
     }
    ],
    "next": {
-    "date": "04.12. 17:00",
-    "opponent": "Slovan Bratislava"
+    "date": "12.12. 18:00",
+    "opponent": "MBK Handlova"
    },
    "note": ""
   },
@@ -1553,8 +1571,8 @@
    "name": "Dinamo Bucharest",
    "logo": "logos/74b5646195b2.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
-   "rank": 4,
+   "league_logo": "logos/9a29112107df.png",
+   "rank": 5,
    "record": "5-2",
    "last5": [
     {
@@ -1678,7 +1696,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 10,
    "record": "4-5",
    "last5": [
@@ -2089,7 +2107,7 @@
    "name": "SCM Craiova",
    "logo": "logos/03dafda0ac7a.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
+   "league_logo": "logos/9a29112107df.png",
    "rank": 10,
    "record": "4-2",
    "last5": [
@@ -2206,9 +2224,18 @@
    "logo": "logos/9d7e8294c55f.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 2,
-   "record": "6-1",
+   "rank": 1,
+   "record": "7-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "76:90",
+     "opponent": "Balkan",
+     "venue": "A",
+     "date": "04.12. 16:00",
+     "pf": 90,
+     "pa": 76
+    },
     {
      "wl": "W",
      "score": "84:79",
@@ -2244,18 +2271,18 @@
      "date": "31.10. 16:00",
      "pf": 88,
      "pa": 79
-    },
-    {
-     "wl": "L",
-     "score": "86:70",
-     "opponent": "Spartak Pleven",
-     "venue": "A",
-     "date": "25.10. 11:00",
-     "pf": 70,
-     "pa": 86
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "76:90",
+     "opponent": "Balkan",
+     "venue": "A",
+     "date": "04.12. 16:00",
+     "pf": 90,
+     "pa": 76
+    },
     {
      "wl": "W",
      "score": "84:79",
@@ -2321,8 +2348,8 @@
     }
    ],
    "next": {
-    "date": "04.12. 16:00",
-    "opponent": "Balkan"
+    "date": "13.12. 16:00",
+    "opponent": "Shumen"
    },
    "note": ""
   },
@@ -2342,7 +2369,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 10,
    "record": "3-6",
    "last5": [
@@ -2413,8 +2440,8 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 6,
+   "league_logo": "logos/11d67384a2ea.png",
+   "rank": 7,
    "record": "6-2",
    "last5": [
     {
@@ -2663,7 +2690,7 @@
    "name": "Vienna Basket",
    "logo": "logos/e7896ed3602c.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/9cba694f5f88.png",
+   "league_logo": "logos/4ecaeb496585.png",
    "rank": 7,
    "record": "3-5",
    "last5": [
@@ -2707,8 +2734,8 @@
     }
    ],
    "next": {
-    "date": "04.12. 19:30",
-    "opponent": "Studentski Centar"
+    "date": "13.12. 16:00",
+    "opponent": "Zadar"
    },
    "note": ""
   },
@@ -2860,7 +2887,7 @@
    "logo": "logos/775bf7be74e5.png",
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
-   "rank": 9,
+   "rank": 8,
    "record": "5-5",
    "last5": [
     {
@@ -3002,7 +3029,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/e38c6600f3ac.png",
+   "league_logo": "logos/11d67384a2ea.png",
    "rank": 2,
    "record": "7-1",
    "last5": [
@@ -3770,7 +3797,7 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
+   "league_logo": "logos/d3db0986330a.png",
    "rank": 7,
    "record": "6-3",
    "last5": [
@@ -3913,7 +3940,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 14,
    "record": "3-6",
    "last5": [
@@ -4057,7 +4084,7 @@
    "logo": "logos/663209a021bb.png",
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
-   "rank": 8,
+   "rank": 7,
    "record": "6-5",
    "last5": [
     {
@@ -4219,8 +4246,17 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 3,
-   "record": "8-3",
+   "record": "9-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "82:104",
+     "opponent": "BK Ogre",
+     "venue": "A",
+     "date": "04.12. 17:00",
+     "pf": 104,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "67:64",
@@ -4256,18 +4292,18 @@
      "date": "01.11. 12:00",
      "pf": 74,
      "pa": 76
-    },
-    {
-     "wl": "L",
-     "score": "89:97",
-     "opponent": "VEF Riga",
-     "venue": "H",
-     "date": "24.10. 16:00",
-     "pf": 89,
-     "pa": 97
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "82:104",
+     "opponent": "BK Ogre",
+     "venue": "A",
+     "date": "04.12. 17:00",
+     "pf": 104,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "67:64",
@@ -4369,8 +4405,8 @@
     }
    ],
    "next": {
-    "date": "04.12. 17:00",
-    "opponent": "BK Ogre"
+    "date": "12.12. 16:00",
+    "opponent": "BC Kalev"
    },
    "note": ""
   },
@@ -4655,8 +4691,8 @@
     }
    ],
    "next": {
-    "date": "04.12. 19:30",
-    "opponent": "Caledonia Gladiators"
+    "date": "13.12. 16:00",
+    "opponent": "Surrey 89ers"
    },
    "note": ""
   },
@@ -5236,7 +5272,7 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 15,
    "record": "2-7",
    "last5": [
@@ -5561,10 +5597,19 @@
    "name": "CSM Oradea",
    "logo": "logos/26ce8a1c4fad.png",
    "league": "Divizia A",
-   "league_logo": "logos/8fb4ca9fe23f.png",
-   "rank": 6,
-   "record": "4-3",
+   "league_logo": "logos/9a29112107df.png",
+   "rank": 4,
+   "record": "5-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "89:70",
+     "opponent": "Valcea",
+     "venue": "H",
+     "date": "04.12. 17:00",
+     "pf": 89,
+     "pa": 70
+    },
     {
      "wl": "L",
      "score": "98:91",
@@ -5600,18 +5645,18 @@
      "date": "24.10. 15:00",
      "pf": 92,
      "pa": 73
-    },
-    {
-     "wl": "L",
-     "score": "87:73",
-     "opponent": "Dinamo Bucharest",
-     "venue": "A",
-     "date": "17.10. 15:00",
-     "pf": 73,
-     "pa": 87
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "89:70",
+     "opponent": "Valcea",
+     "venue": "H",
+     "date": "04.12. 17:00",
+     "pf": 89,
+     "pa": 70
+    },
     {
      "wl": "L",
      "score": "98:91",
@@ -5677,8 +5722,8 @@
     }
    ],
    "next": {
-    "date": "04.12. 17:00",
-    "opponent": "Valcea"
+    "date": "12.12. 16:00",
+    "opponent": "BC Steaua Bucuresti"
    },
    "note": ""
   },
@@ -5821,7 +5866,7 @@
    "logo": "logos/c81d0ffece92.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 3,
+   "rank": 4,
    "record": "6-1",
    "last5": [
     {
