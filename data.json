@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-03 17:02",
+ "updated": "2026-12-04 09:30",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -552,7 +552,7 @@
    "name": "Opava",
    "logo": "logos/2b9d2314db05.png",
    "league": "NBL",
-   "league_logo": "logos/d187bee6c341.png",
+   "league_logo": "logos/50067aa1be3f.png",
    "rank": 9,
    "record": "4-10",
    "last5": [
@@ -1125,7 +1125,7 @@
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 8,
+   "rank": 10,
    "record": "4-4",
    "last5": [
     {
@@ -1678,7 +1678,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 10,
    "record": "4-5",
    "last5": [
@@ -2414,7 +2414,7 @@
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 5,
+   "rank": 6,
    "record": "6-2",
    "last5": [
     {
@@ -3271,9 +3271,18 @@
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 10,
-   "record": "4-5",
+   "rank": 11,
+   "record": "4-6",
    "last5": [
+    {
+     "wl": "L",
+     "score": "90:84",
+     "opponent": "Frankfurt",
+     "venue": "A",
+     "date": "03.12. 17:30",
+     "pf": 84,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "91:96",
@@ -3309,20 +3318,20 @@
      "date": "31.10. 17:30",
      "pf": 96,
      "pa": 72
-    },
-    {
-     "wl": "W",
-     "score": "98:88",
-     "opponent": "Chemnitz",
-     "venue": "H",
-     "date": "26.10. 19:00",
-     "pf": 98,
-     "pa": 88
     }
    ],
    "games": [
     {
      "wl": "L",
+     "score": "90:84",
+     "opponent": "Frankfurt",
+     "venue": "A",
+     "date": "03.12. 17:30",
+     "pf": 84,
+     "pa": 90
+    },
+    {
+     "wl": "L",
      "score": "91:96",
      "opponent": "Vechta",
      "venue": "H",
@@ -3365,20 +3374,11 @@
      "date": "26.10. 19:00",
      "pf": 98,
      "pa": 88
-    },
-    {
-     "wl": "L",
-     "score": "101:62",
-     "opponent": "Rostock",
-     "venue": "A",
-     "date": "10.10. 16:30",
-     "pf": 62,
-     "pa": 101
     }
    ],
    "next": {
-    "date": "03.12. 17:30",
-    "opponent": "Frankfurt"
+    "date": "05.12. 17:30",
+    "opponent": "Ludwigsburg"
    },
    "note": ""
   },
@@ -3913,7 +3913,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 14,
    "record": "3-6",
    "last5": [
@@ -4798,7 +4798,7 @@
    "name": "Bakken Bears",
    "logo": "logos/50d68c9585bb.png",
    "league": "Basketligaen",
-   "league_logo": "logos/9a891855be95.png",
+   "league_logo": "logos/40f2ae364ba9.png",
    "rank": 3,
    "record": "9-1",
    "last5": [
@@ -5236,7 +5236,7 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 15,
    "record": "2-7",
    "last5": [
@@ -5821,9 +5821,18 @@
    "logo": "logos/c81d0ffece92.png",
    "league": "NBL",
    "league_logo": "logos/e6f4a097ec8d.png",
-   "rank": 7,
-   "record": "5-1",
+   "rank": 3,
+   "record": "6-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "74:99",
+     "opponent": "Botev Academic",
+     "venue": "A",
+     "date": "03.12. 17:00",
+     "pf": 99,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "85:77",
@@ -5859,18 +5868,18 @@
      "date": "24.10. 16:00",
      "pf": 87,
      "pa": 65
-    },
-    {
-     "wl": "W",
-     "score": "95:98",
-     "opponent": "Beroe",
-     "venue": "A",
-     "date": "17.10. 12:30",
-     "pf": 98,
-     "pa": 95
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "74:99",
+     "opponent": "Botev Academic",
+     "venue": "A",
+     "date": "03.12. 17:00",
+     "pf": 99,
+     "pa": 74
+    },
     {
      "wl": "W",
      "score": "85:77",
