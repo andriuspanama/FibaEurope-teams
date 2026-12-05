@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-05 02:46",
+ "updated": "2026-12-05 11:31",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -1830,8 +1830,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 10:00",
-    "opponent": "Karsiyaka"
+    "date": "13.12. 12:30",
+    "opponent": "Bursaspor"
    },
    "note": ""
   },
@@ -4566,8 +4566,8 @@
     }
    ],
    "next": {
-    "date": "05.12. 18:30",
-    "opponent": "Bora"
+    "date": "12.12. 16:00",
+    "opponent": "Sigal Prishtina"
    },
    "note": ""
   },
@@ -5040,7 +5040,7 @@
    "name": "Geneva Lions",
    "logo": "logos/6d70f4af8b87.png",
    "league": "SB League",
-   "league_logo": "logos/aa275f58a5d2.png",
+   "league_logo": "logos/84ba8e573800.png",
    "rank": 1,
    "record": "9-0",
    "last5": [
@@ -6044,7 +6044,7 @@
    "name": "Fribourg Olympic",
    "logo": "logos/87c0ce08f7ac.png",
    "league": "SB League",
-   "league_logo": "logos/aa275f58a5d2.png",
+   "league_logo": "logos/84ba8e573800.png",
    "rank": 3,
    "record": "7-2",
    "last5": [
