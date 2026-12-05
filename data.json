@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-04 20:22",
+ "updated": "2026-12-05 02:46",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -1000,7 +1000,7 @@
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
    "league_logo": "logos/f0a5f6fa9273.png",
-   "rank": 6,
+   "rank": 4,
    "record": "5-3",
    "last5": [
     {
@@ -1133,8 +1133,8 @@
    "name": "Zielona Gora",
    "logo": "logos/bb6058280ddf.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
-   "rank": 10,
+   "league_logo": "logos/e38c6600f3ac.png",
+   "rank": 11,
    "record": "4-4",
    "last5": [
     {
@@ -1571,7 +1571,7 @@
    "name": "Dinamo Bucharest",
    "logo": "logos/74b5646195b2.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 5,
    "record": "5-2",
    "last5": [
@@ -2107,7 +2107,7 @@
    "name": "SCM Craiova",
    "logo": "logos/03dafda0ac7a.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 10,
    "record": "4-2",
    "last5": [
@@ -2369,7 +2369,7 @@
    "name": "Nancy",
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 10,
    "record": "3-6",
    "last5": [
@@ -2440,7 +2440,7 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 7,
    "record": "6-2",
    "last5": [
@@ -2690,10 +2690,19 @@
    "name": "Vienna Basket",
    "logo": "logos/e7896ed3602c.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
-   "rank": 7,
-   "record": "3-5",
+   "league_logo": "logos/9cba694f5f88.png",
+   "rank": 5,
+   "record": "4-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "87:84",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "04.12. 19:30",
+     "pf": 87,
+     "pa": 84
+    },
     {
      "wl": "L",
      "score": "87:61",
@@ -2714,6 +2723,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "87:84",
+     "opponent": "Studentski Centar",
+     "venue": "H",
+     "date": "04.12. 19:30",
+     "pf": 87,
+     "pa": 84
+    },
     {
      "wl": "L",
      "score": "87:61",
@@ -3029,7 +3047,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 2,
    "record": "7-1",
    "last5": [
@@ -3797,7 +3815,7 @@
    "name": "Chalon/Saone",
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
-   "league_logo": "logos/d3db0986330a.png",
+   "league_logo": "logos/c611aab280e5.png",
    "rank": 7,
    "record": "6-3",
    "last5": [
@@ -4558,9 +4576,18 @@
    "logo": "logos/a2efec1b9ac2.png",
    "league": "SLB",
    "league_logo": "logos/f777b3e960be.png",
-   "rank": 7,
-   "record": "5-7",
+   "rank": 6,
+   "record": "6-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "82:94",
+     "opponent": "Caledonia Gladiators",
+     "venue": "A",
+     "date": "04.12. 19:30",
+     "pf": 94,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "81:96",
@@ -4596,18 +4623,18 @@
      "date": "01.11. 16:00",
      "pf": 91,
      "pa": 85
-    },
-    {
-     "wl": "W",
-     "score": "74:78",
-     "opponent": "Bristol Flyers",
-     "venue": "A",
-     "date": "30.10. 19:30",
-     "pf": 78,
-     "pa": 74
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "82:94",
+     "opponent": "Caledonia Gladiators",
+     "venue": "A",
+     "date": "04.12. 19:30",
+     "pf": 94,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "81:96",
@@ -4688,6 +4715,33 @@
      "date": "09.10. 18:30",
      "pf": 91,
      "pa": 105
+    },
+    {
+     "wl": "L",
+     "score": "64:73",
+     "opponent": "Liverpool",
+     "venue": "H",
+     "date": "04.10. 15:00",
+     "pf": 64,
+     "pa": 73
+    },
+    {
+     "wl": "L",
+     "score": "76:58",
+     "opponent": "Bristol Flyers",
+     "venue": "A",
+     "date": "02.10. 18:30",
+     "pf": 58,
+     "pa": 76
+    },
+    {
+     "wl": "W",
+     "score": "79:67",
+     "opponent": "Surrey 89ers",
+     "venue": "H",
+     "date": "27.09. 14:00",
+     "pf": 79,
+     "pa": 67
     }
    ],
    "next": {
@@ -5597,7 +5651,7 @@
    "name": "CSM Oradea",
    "logo": "logos/26ce8a1c4fad.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 4,
    "record": "5-3",
    "last5": [
