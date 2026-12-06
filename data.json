@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-05 19:55",
+ "updated": "2026-12-06 02:04",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -884,7 +884,7 @@
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 13,
+   "rank": 12,
    "record": "4-5",
    "last5": [
     {
@@ -1026,10 +1026,19 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/cc3eb03ee169.png",
-   "rank": 4,
-   "record": "5-3",
+   "league_logo": "logos/f0a5f6fa9273.png",
+   "rank": 3,
+   "record": "6-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "57:89",
+     "opponent": "Belfius Mons",
+     "venue": "A",
+     "date": "05.12. 19:30",
+     "pf": 89,
+     "pa": 57
+    },
     {
      "wl": "W",
      "score": "92:48",
@@ -1065,18 +1074,18 @@
      "date": "31.10. 19:30",
      "pf": 66,
      "pa": 54
-    },
-    {
-     "wl": "W",
-     "score": "65:70",
-     "opponent": "Spirou Charleroi",
-     "venue": "A",
-     "date": "23.10. 18:30",
-     "pf": 70,
-     "pa": 65
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "57:89",
+     "opponent": "Belfius Mons",
+     "venue": "A",
+     "date": "05.12. 19:30",
+     "pf": 89,
+     "pa": 57
+    },
     {
      "wl": "W",
      "score": "92:48",
@@ -2036,7 +2045,7 @@
    "name": "Sporting CP",
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
-   "league_logo": "logos/e985fcdd375b.png",
+   "league_logo": "logos/b924ca13583e.png",
    "rank": 4,
    "record": "5-4",
    "last5": [
@@ -2682,7 +2691,7 @@
    "name": "Keravnos",
    "logo": "logos/9df64c496b64.png",
    "league": "Division A",
-   "league_logo": "logos/91f890f3c477.png",
+   "league_logo": "logos/0da4d7fc3ac7.png",
    "rank": 1,
    "record": "6-1",
    "last5": [
@@ -2879,9 +2888,18 @@
    "logo": "logos/3cef783b60c3.png",
    "league": "Extraliga",
    "league_logo": "logos/e2f53afac3df.png",
-   "rank": 9,
-   "record": "4-5",
+   "rank": 6,
+   "record": "5-5",
    "last5": [
+    {
+     "wl": "W",
+     "score": "82:79",
+     "opponent": "BC Komarno",
+     "venue": "H",
+     "date": "05.12. 18:00",
+     "pf": 82,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "85:75",
@@ -2917,18 +2935,18 @@
      "date": "31.10. 18:00",
      "pf": 84,
      "pa": 92
-    },
-    {
-     "wl": "L",
-     "score": "73:85",
-     "opponent": "Levice",
-     "venue": "H",
-     "date": "24.10. 16:00",
-     "pf": 73,
-     "pa": 85
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "82:79",
+     "opponent": "BC Komarno",
+     "venue": "H",
+     "date": "05.12. 18:00",
+     "pf": 82,
+     "pa": 79
+    },
     {
      "wl": "W",
      "score": "85:75",
@@ -3451,7 +3469,7 @@
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 13,
+   "rank": 12,
    "record": "4-7",
    "last5": [
     {
@@ -3575,7 +3593,7 @@
    "name": "AEK Larnaca",
    "logo": "logos/4e49de659cee.png",
    "league": "Division A",
-   "league_logo": "logos/91f890f3c477.png",
+   "league_logo": "logos/0da4d7fc3ac7.png",
    "rank": 2,
    "record": "6-0",
    "last5": [
@@ -4737,8 +4755,8 @@
     }
    ],
    "next": {
-    "date": "12.12. 16:00",
-    "opponent": "Sigal Prishtina"
+    "date": "06.12. 19:00",
+    "opponent": "Bora"
    },
    "note": ""
   },
@@ -4925,7 +4943,7 @@
    "name": "Benfica",
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
-   "league_logo": "logos/e985fcdd375b.png",
+   "league_logo": "logos/b924ca13583e.png",
    "rank": 2,
    "record": "8-1",
    "last5": [
