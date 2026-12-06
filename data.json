@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-06 02:04",
+ "updated": "2026-12-06 11:26",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -570,7 +570,7 @@
    "name": "Opava",
    "logo": "logos/2b9d2314db05.png",
    "league": "NBL",
-   "league_logo": "logos/d187bee6c341.png",
+   "league_logo": "logos/50067aa1be3f.png",
    "rank": 9,
    "record": "5-10",
    "last5": [
@@ -1017,8 +1017,8 @@
     }
    ],
    "next": {
-    "date": "06.12. 11:00",
-    "opponent": "Barcelona"
+    "date": "11.12. 19:00",
+    "opponent": "San Pablo Burgos"
    },
    "note": ""
   },
@@ -1026,7 +1026,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
+   "league_logo": "logos/cc3eb03ee169.png",
    "rank": 3,
    "record": "6-3",
    "last5": [
