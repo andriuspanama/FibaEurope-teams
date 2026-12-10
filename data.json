@@ -1,7 +1,7 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-09 20:00",
- "comp_logo": "logos/3b5de720f639.png",
+ "updated": "2026-12-10 09:13",
+ "comp_logo": "logos/841ec0a2ef75.png",
  "teams": [
   {
    "name": "Trier",
@@ -102,15 +102,6 @@
      "date": "24.10. 18:00",
      "pf": 97,
      "pa": 88
-    },
-    {
-     "wl": "W",
-     "score": "95:75",
-     "opponent": "Alba Berlin",
-     "venue": "H",
-     "date": "10.10. 18:00",
-     "pf": 95,
-     "pa": 75
     }
    ],
    "next": {
@@ -257,7 +248,7 @@
    "name": "Trepca",
    "logo": "logos/810b4f64625d.png",
    "league": "Superliga",
-   "league_logo": "logos/7647d2406035.png",
+   "league_logo": "logos/4a78e02d91eb.png",
    "rank": 1,
    "record": "9-2",
    "last5": [
@@ -513,24 +504,6 @@
      "date": "10.10. 17:00",
      "pf": 86,
      "pa": 62
-    },
-    {
-     "wl": "W",
-     "score": "94:73",
-     "opponent": "Kvarner",
-     "venue": "H",
-     "date": "02.10. 16:00",
-     "pf": 94,
-     "pa": 73
-    },
-    {
-     "wl": "W",
-     "score": "66:81",
-     "opponent": "Dubrovnik",
-     "venue": "A",
-     "date": "26.09. 18:00",
-     "pf": 81,
-     "pa": 66
     }
    ],
    "next": {
@@ -927,7 +900,7 @@
    "name": "Oostende",
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
-   "league_logo": "logos/f0a5f6fa9273.png",
+   "league_logo": "logos/cc3eb03ee169.png",
    "rank": 2,
    "record": "6-3",
    "last5": [
@@ -1034,7 +1007,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/cb9f1e398563.png",
+   "league_logo": "logos/c68ff65a02e9.png",
    "rank": 10,
    "record": "5-5",
    "last5": [
@@ -2466,7 +2439,7 @@
    "name": "Keravnos",
    "logo": "logos/9df64c496b64.png",
    "league": "Division A",
-   "league_logo": "logos/91f890f3c477.png",
+   "league_logo": "logos/0da4d7fc3ac7.png",
    "rank": 1,
    "record": "6-1",
    "last5": [
@@ -3323,7 +3296,7 @@
    "name": "AEK Larnaca",
    "logo": "logos/4e49de659cee.png",
    "league": "Division A",
-   "league_logo": "logos/91f890f3c477.png",
+   "league_logo": "logos/0da4d7fc3ac7.png",
    "rank": 2,
    "record": "6-0",
    "last5": [
@@ -3573,7 +3546,7 @@
    "name": "MZT Skopje",
    "logo": "logos/0fc661c718c4.png",
    "league": "Super League",
-   "league_logo": "logos/7bfc98f20b70.png",
+   "league_logo": "logos/e8b6c8277c1e.png",
    "rank": 2,
    "record": "7-2",
    "last5": [
@@ -3673,113 +3646,6 @@
    "next": {
     "date": "12.12. 17:00",
     "opponent": "MKK Kumanovo"
-   },
-   "note": ""
-  },
-  {
-   "name": "Chalon/Saone",
-   "logo": "logos/55f3e5566e65.png",
-   "league": "LNB",
-   "league_logo": "logos/c611aab280e5.png",
-   "rank": 6,
-   "record": "6-4",
-   "last5": [
-    {
-     "wl": "L",
-     "score": "83:79",
-     "opponent": "Gravelines-Dunkerque",
-     "venue": "A",
-     "date": "05.12. 18:00",
-     "pf": 79,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "104:89",
-     "opponent": "Saint Quentin",
-     "venue": "H",
-     "date": "21.11. 17:00",
-     "pf": 104,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "97:74",
-     "opponent": "Boulazac",
-     "venue": "H",
-     "date": "14.11. 17:00",
-     "pf": 97,
-     "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "93:81",
-     "opponent": "Nanterre",
-     "venue": "A",
-     "date": "07.11. 17:30",
-     "pf": 81,
-     "pa": 93
-    },
-    {
-     "wl": "L",
-     "score": "116:112",
-     "opponent": "Paris",
-     "venue": "A",
-     "date": "01.11. 18:00",
-     "pf": 112,
-     "pa": 116
-    }
-   ],
-   "games": [
-    {
-     "wl": "L",
-     "score": "83:79",
-     "opponent": "Gravelines-Dunkerque",
-     "venue": "A",
-     "date": "05.12. 18:00",
-     "pf": 79,
-     "pa": 83
-    },
-    {
-     "wl": "W",
-     "score": "104:89",
-     "opponent": "Saint Quentin",
-     "venue": "H",
-     "date": "21.11. 17:00",
-     "pf": 104,
-     "pa": 89
-    },
-    {
-     "wl": "W",
-     "score": "97:74",
-     "opponent": "Boulazac",
-     "venue": "H",
-     "date": "14.11. 17:00",
-     "pf": 97,
-     "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "93:81",
-     "opponent": "Nanterre",
-     "venue": "A",
-     "date": "07.11. 17:30",
-     "pf": 81,
-     "pa": 93
-    },
-    {
-     "wl": "L",
-     "score": "116:112",
-     "opponent": "Paris",
-     "venue": "A",
-     "date": "01.11. 18:00",
-     "pf": 112,
-     "pa": 116
-    }
-   ],
-   "next": {
-    "date": "12.12. 17:30",
-    "opponent": "Le Mans"
    },
    "note": ""
   },
@@ -3909,29 +3775,118 @@
      "date": "10.10. 12:30",
      "pf": 91,
      "pa": 90
-    },
-    {
-     "wl": "L",
-     "score": "85:84",
-     "opponent": "Fenerbahce",
-     "venue": "A",
-     "date": "04.10. 12:30",
-     "pf": 84,
-     "pa": 85
-    },
-    {
-     "wl": "W",
-     "score": "88:79",
-     "opponent": "Esenler Erokspor",
-     "venue": "H",
-     "date": "28.09. 16:00",
-     "pf": 88,
-     "pa": 79
     }
    ],
    "next": {
     "date": "12.12. 15:00",
     "opponent": "Karsiyaka"
+   },
+   "note": ""
+  },
+  {
+   "name": "Chalon/Saone",
+   "logo": "logos/55f3e5566e65.png",
+   "league": "LNB",
+   "league_logo": "logos/c611aab280e5.png",
+   "rank": 6,
+   "record": "6-4",
+   "last5": [
+    {
+     "wl": "L",
+     "score": "83:79",
+     "opponent": "Gravelines-Dunkerque",
+     "venue": "A",
+     "date": "05.12. 18:00",
+     "pf": 79,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "104:89",
+     "opponent": "Saint Quentin",
+     "venue": "H",
+     "date": "21.11. 17:00",
+     "pf": 104,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "97:74",
+     "opponent": "Boulazac",
+     "venue": "H",
+     "date": "14.11. 17:00",
+     "pf": 97,
+     "pa": 74
+    },
+    {
+     "wl": "L",
+     "score": "93:81",
+     "opponent": "Nanterre",
+     "venue": "A",
+     "date": "07.11. 17:30",
+     "pf": 81,
+     "pa": 93
+    },
+    {
+     "wl": "L",
+     "score": "116:112",
+     "opponent": "Paris",
+     "venue": "A",
+     "date": "01.11. 18:00",
+     "pf": 112,
+     "pa": 116
+    }
+   ],
+   "games": [
+    {
+     "wl": "L",
+     "score": "83:79",
+     "opponent": "Gravelines-Dunkerque",
+     "venue": "A",
+     "date": "05.12. 18:00",
+     "pf": 79,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "104:89",
+     "opponent": "Saint Quentin",
+     "venue": "H",
+     "date": "21.11. 17:00",
+     "pf": 104,
+     "pa": 89
+    },
+    {
+     "wl": "W",
+     "score": "97:74",
+     "opponent": "Boulazac",
+     "venue": "H",
+     "date": "14.11. 17:00",
+     "pf": 97,
+     "pa": 74
+    },
+    {
+     "wl": "L",
+     "score": "93:81",
+     "opponent": "Nanterre",
+     "venue": "A",
+     "date": "07.11. 17:30",
+     "pf": 81,
+     "pa": 93
+    },
+    {
+     "wl": "L",
+     "score": "116:112",
+     "opponent": "Paris",
+     "venue": "A",
+     "date": "01.11. 18:00",
+     "pf": 112,
+     "pa": 116
+    }
+   ],
+   "next": {
+    "date": "12.12. 17:30",
+    "opponent": "Le Mans"
    },
    "note": ""
   },
@@ -4207,7 +4162,7 @@
    "name": "Bashkimi",
    "logo": "logos/8072a67893db.png",
    "league": "Superliga",
-   "league_logo": "logos/7647d2406035.png",
+   "league_logo": "logos/4a78e02d91eb.png",
    "rank": 3,
    "record": "7-4",
    "last5": [
@@ -4329,33 +4284,6 @@
      "date": "10.10. 17:30",
      "pf": 78,
      "pa": 58
-    },
-    {
-     "wl": "W",
-     "score": "84:76",
-     "opponent": "Trepca",
-     "venue": "H",
-     "date": "03.10. 17:30",
-     "pf": 84,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "84:100",
-     "opponent": "Rahoveci",
-     "venue": "A",
-     "date": "26.09. 15:00",
-     "pf": 100,
-     "pa": 84
-    },
-    {
-     "wl": "W",
-     "score": "96:60",
-     "opponent": "Golden Eagle Ylli",
-     "venue": "H",
-     "date": "20.09. 15:00",
-     "pf": 96,
-     "pa": 60
     }
    ],
    "next": {
@@ -4368,7 +4296,7 @@
    "name": "Manchester Basketball",
    "logo": "logos/a2efec1b9ac2.png",
    "league": "SLB",
-   "league_logo": "logos/bfd4ead64284.png",
+   "league_logo": "logos/f777b3e960be.png",
    "rank": 7,
    "record": "6-7",
    "last5": [
@@ -4490,51 +4418,6 @@
      "date": "18.10. 14:00",
      "pf": 92,
      "pa": 94
-    },
-    {
-     "wl": "W",
-     "score": "78:81",
-     "opponent": "Newcastle Eagles",
-     "venue": "A",
-     "date": "16.10. 18:30",
-     "pf": 81,
-     "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "91:105",
-     "opponent": "Cheshire Phoenix",
-     "venue": "H",
-     "date": "09.10. 18:30",
-     "pf": 91,
-     "pa": 105
-    },
-    {
-     "wl": "L",
-     "score": "64:73",
-     "opponent": "Liverpool",
-     "venue": "H",
-     "date": "04.10. 15:00",
-     "pf": 64,
-     "pa": 73
-    },
-    {
-     "wl": "L",
-     "score": "76:58",
-     "opponent": "Bristol Flyers",
-     "venue": "A",
-     "date": "02.10. 18:30",
-     "pf": 58,
-     "pa": 76
-    },
-    {
-     "wl": "W",
-     "score": "79:67",
-     "opponent": "Surrey 89ers",
-     "venue": "H",
-     "date": "27.09. 14:00",
-     "pf": 79,
-     "pa": 67
     }
    ],
    "next": {
@@ -4547,7 +4430,7 @@
    "name": "Bakken Bears",
    "logo": "logos/50d68c9585bb.png",
    "league": "Basketligaen",
-   "league_logo": "logos/40f2ae364ba9.png",
+   "league_logo": "logos/9a891855be95.png",
    "rank": 4,
    "record": "9-1",
    "last5": [
