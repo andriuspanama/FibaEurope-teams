@@ -1,7 +1,7 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-17 19:33",
- "comp_logo": "logos/841ec0a2ef75.png",
+ "updated": "2026-12-18 00:13",
+ "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
@@ -1079,9 +1079,18 @@
    "logo": "logos/280469de6fb4.png",
    "league": "Extraliga",
    "league_logo": "logos/e2f53afac3df.png",
-   "rank": 3,
-   "record": "9-2",
+   "rank": 2,
+   "record": "10-2",
    "last5": [
+    {
+     "wl": "W",
+     "score": "84:67",
+     "opponent": "Slovan Bratislava",
+     "venue": "H",
+     "date": "17.12. 18:00",
+     "pf": 84,
+     "pa": 67
+    },
     {
      "wl": "L",
      "score": "86:85",
@@ -1117,18 +1126,18 @@
      "date": "14.11. 17:00",
      "pf": 81,
      "pa": 78
-    },
-    {
-     "wl": "W",
-     "score": "88:79",
-     "opponent": "Iskra Svit",
-     "venue": "H",
-     "date": "07.11. 17:00",
-     "pf": 88,
-     "pa": 79
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "84:67",
+     "opponent": "Slovan Bratislava",
+     "venue": "H",
+     "date": "17.12. 18:00",
+     "pf": 84,
+     "pa": 67
+    },
     {
      "wl": "L",
      "score": "86:85",
@@ -1191,6 +1200,42 @@
      "date": "18.10. 16:00",
      "pf": 98,
      "pa": 84
+    },
+    {
+     "wl": "W",
+     "score": "85:108",
+     "opponent": "Kosice Wolves",
+     "venue": "A",
+     "date": "09.10. 16:00",
+     "pf": 108,
+     "pa": 85
+    },
+    {
+     "wl": "W",
+     "score": "87:83",
+     "opponent": "BC Komarno",
+     "venue": "H",
+     "date": "03.10. 16:00",
+     "pf": 87,
+     "pa": 83
+    },
+    {
+     "wl": "W",
+     "score": "82:61",
+     "opponent": "Inter Basket",
+     "venue": "H",
+     "date": "30.09. 16:00",
+     "pf": 82,
+     "pa": 61
+    },
+    {
+     "wl": "W",
+     "score": "91:75",
+     "opponent": "MBK Handlova",
+     "venue": "H",
+     "date": "26.09. 16:00",
+     "pf": 91,
+     "pa": 75
     }
    ],
    "next": {
@@ -2286,7 +2331,7 @@
    "name": "Keravnos",
    "logo": "logos/9df64c496b64.png",
    "league": "Division A",
-   "league_logo": "logos/91f890f3c477.png",
+   "league_logo": "logos/0da4d7fc3ac7.png",
    "rank": 2,
    "record": "6-2",
    "last5": [
@@ -3053,7 +3098,7 @@
    "name": "AEK Larnaca",
    "logo": "logos/4e49de659cee.png",
    "league": "Division A",
-   "league_logo": "logos/91f890f3c477.png",
+   "league_logo": "logos/0da4d7fc3ac7.png",
    "rank": 1,
    "record": "7-0",
    "last5": [
@@ -4070,7 +4115,7 @@
    "name": "Bakken Bears",
    "logo": "logos/50d68c9585bb.png",
    "league": "Basketligaen",
-   "league_logo": "logos/9a891855be95.png",
+   "league_logo": "logos/40f2ae364ba9.png",
    "rank": 3,
    "record": "10-1",
    "last5": [
@@ -4535,7 +4580,7 @@
    "logo": "logos/37075e153733.png",
    "league": "Extraliga",
    "league_logo": "logos/e2f53afac3df.png",
-   "rank": 1,
+   "rank": 3,
    "record": "10-2",
    "last5": [
     {
