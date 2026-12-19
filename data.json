@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-19 20:54",
+ "updated": "2026-12-19 23:44",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -999,7 +999,7 @@
    "name": "Basquet Girona",
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
-   "league_logo": "logos/c68ff65a02e9.png",
+   "league_logo": "logos/cb9f1e398563.png",
    "rank": 9,
    "record": "7-5",
    "last5": [
@@ -1786,7 +1786,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 13,
    "record": "4-7",
    "last5": [
@@ -2523,7 +2523,7 @@
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 11,
+   "rank": 10,
    "record": "4-8",
    "last5": [
     {
@@ -2754,7 +2754,7 @@
    "name": "Keravnos",
    "logo": "logos/9df64c496b64.png",
    "league": "Division A",
-   "league_logo": "logos/0da4d7fc3ac7.png",
+   "league_logo": "logos/91f890f3c477.png",
    "rank": 2,
    "record": "7-2",
    "last5": [
@@ -3505,9 +3505,18 @@
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 12,
-   "record": "4-7",
+   "rank": 15,
+   "record": "4-8",
    "last5": [
+    {
+     "wl": "L",
+     "score": "95:98",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "19.12. 19:00",
+     "pf": 95,
+     "pa": 98
+    },
     {
      "wl": "L",
      "score": "88:81",
@@ -3534,29 +3543,20 @@
      "date": "20.11. 19:00",
      "pf": 91,
      "pa": 96
-    },
-    {
-     "wl": "L",
-     "score": "91:84",
-     "opponent": "Hamburg",
-     "venue": "A",
-     "date": "14.11. 19:00",
-     "pf": 84,
-     "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "73:94",
-     "opponent": "Bayern",
-     "venue": "H",
-     "date": "08.11. 17:00",
-     "pf": 73,
-     "pa": 94
     }
    ],
    "games": [
     {
      "wl": "L",
+     "score": "95:98",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "19.12. 19:00",
+     "pf": 95,
+     "pa": 98
+    },
+    {
+     "wl": "L",
      "score": "88:81",
      "opponent": "Ludwigsburg",
      "venue": "A",
@@ -3581,24 +3581,6 @@
      "date": "20.11. 19:00",
      "pf": 91,
      "pa": 96
-    },
-    {
-     "wl": "L",
-     "score": "91:84",
-     "opponent": "Hamburg",
-     "venue": "A",
-     "date": "14.11. 19:00",
-     "pf": 84,
-     "pa": 91
-    },
-    {
-     "wl": "L",
-     "score": "73:94",
-     "opponent": "Bayern",
-     "venue": "H",
-     "date": "08.11. 17:00",
-     "pf": 73,
-     "pa": 94
     }
    ],
    "next": {
@@ -3611,7 +3593,7 @@
    "name": "AEK Larnaca",
    "logo": "logos/4e49de659cee.png",
    "league": "Division A",
-   "league_logo": "logos/0da4d7fc3ac7.png",
+   "league_logo": "logos/91f890f3c477.png",
    "rank": 1,
    "record": "8-0",
    "last5": [
@@ -3888,7 +3870,7 @@
    "name": "MZT Skopje",
    "logo": "logos/0fc661c718c4.png",
    "league": "Super League",
-   "league_logo": "logos/7bfc98f20b70.png",
+   "league_logo": "logos/e8b6c8277c1e.png",
    "rank": 2,
    "record": "8-2",
    "last5": [
@@ -3977,7 +3959,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 5,
    "record": "6-6",
    "last5": [
@@ -4148,7 +4130,7 @@
    "logo": "logos/55f3e5566e65.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 8,
+   "rank": 9,
    "record": "6-6",
    "last5": [
     {
@@ -4737,7 +4719,7 @@
    "name": "Manchester Basketball",
    "logo": "logos/a2efec1b9ac2.png",
    "league": "SLB",
-   "league_logo": "logos/f777b3e960be.png",
+   "league_logo": "logos/bfd4ead64284.png",
    "rank": 7,
    "record": "6-9",
    "last5": [
@@ -5184,7 +5166,7 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 11,
    "record": "4-8",
    "last5": [
