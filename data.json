@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-19 03:59",
+ "updated": "2026-12-19 11:32",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -114,7 +114,7 @@
    "name": "Trepca",
    "logo": "logos/810b4f64625d.png",
    "league": "Superliga",
-   "league_logo": "logos/7647d2406035.png",
+   "league_logo": "logos/4a78e02d91eb.png",
    "rank": 1,
    "record": "10-2",
    "last5": [
@@ -1114,7 +1114,7 @@
    "name": "Levice",
    "logo": "logos/280469de6fb4.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 3,
    "record": "10-2",
    "last5": [
@@ -1284,7 +1284,7 @@
    "name": "Szolnoki Olaj",
    "logo": "logos/e5b6889ee037.png",
    "league": "NB I. A",
-   "league_logo": "logos/61a093b35850.png",
+   "league_logo": "logos/e25024497cfd.png",
    "rank": 3,
    "record": "8-4",
    "last5": [
@@ -1409,7 +1409,7 @@
    "name": "Dinamo Bucharest",
    "logo": "logos/74b5646195b2.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 4,
    "record": "7-2",
    "last5": [
@@ -1534,7 +1534,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 12,
    "record": "4-7",
    "last5": [
@@ -1784,7 +1784,7 @@
    "name": "Sporting CP",
    "logo": "logos/b9b668dca314.png",
    "league": "LPB",
-   "league_logo": "logos/b924ca13583e.png",
+   "league_logo": "logos/e985fcdd375b.png",
    "rank": 7,
    "record": "5-5",
    "last5": [
@@ -1909,7 +1909,7 @@
    "name": "SCM Craiova",
    "logo": "logos/03dafda0ac7a.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 12,
    "record": "4-4",
    "last5": [
@@ -2358,8 +2358,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 11:30",
-    "opponent": "Gdynia"
+    "date": "26.12. 11:30",
+    "opponent": "Zielona Gora"
    },
    "note": ""
   },
@@ -2492,7 +2492,7 @@
    "name": "Vienna Basket",
    "logo": "logos/e7896ed3602c.png",
    "league": "Adrijos lyga",
-   "league_logo": "logos/4ecaeb496585.png",
+   "league_logo": "logos/9cba694f5f88.png",
    "rank": 6,
    "record": "5-5",
    "last5": [
@@ -2527,7 +2527,7 @@
    "name": "Nitra Blue Wings",
    "logo": "logos/3cef783b60c3.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 8,
    "record": "5-5",
    "last5": [
@@ -3437,7 +3437,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 9,
    "record": "5-6",
    "last5": [
@@ -3553,8 +3553,8 @@
     }
    ],
    "next": {
-    "date": "19.12. 10:00",
-    "opponent": "Bursaspor"
+    "date": "26.12. 15:00",
+    "opponent": "Besiktas"
    },
    "note": ""
   },
@@ -3901,7 +3901,7 @@
    "name": "Bashkimi",
    "logo": "logos/8072a67893db.png",
    "league": "Superliga",
-   "league_logo": "logos/7647d2406035.png",
+   "league_logo": "logos/4a78e02d91eb.png",
    "rank": 3,
    "record": "8-4",
    "last5": [
@@ -4312,7 +4312,7 @@
    "name": "Benfica",
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
-   "league_logo": "logos/b924ca13583e.png",
+   "league_logo": "logos/e985fcdd375b.png",
    "rank": 2,
    "record": "9-1",
    "last5": [
@@ -4437,7 +4437,7 @@
    "name": "Denizli Basket",
    "logo": "logos/8b3accd736f1.png",
    "league": "Super Lig",
-   "league_logo": "logos/577d84baf758.png",
+   "league_logo": "logos/883974099325.png",
    "rank": 15,
    "record": "3-8",
    "last5": [
@@ -4687,7 +4687,7 @@
    "name": "BC Prievidza",
    "logo": "logos/37075e153733.png",
    "league": "Extraliga",
-   "league_logo": "logos/e2f53afac3df.png",
+   "league_logo": "logos/f143d20206a0.png",
    "rank": 1,
    "record": "10-2",
    "last5": [
@@ -5074,7 +5074,7 @@
    "name": "CSM Oradea",
    "logo": "logos/26ce8a1c4fad.png",
    "league": "Divizia A",
-   "league_logo": "logos/9a29112107df.png",
+   "league_logo": "logos/8fb4ca9fe23f.png",
    "rank": 6,
    "record": "6-3",
    "last5": [
