@@ -1,16 +1,25 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-26 17:23",
+ "updated": "2026-12-26 21:25",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
-   "rank": 3,
-   "record": "8-3",
+   "league_logo": "logos/5408e2e1f9f8.png",
+   "rank": 4,
+   "record": "8-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "90:85",
+     "opponent": "Ulm",
+     "venue": "A",
+     "date": "26.12. 15:30",
+     "pf": 85,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "73:94",
@@ -46,18 +55,18 @@
      "date": "15.11. 14:00",
      "pf": 99,
      "pa": 85
-    },
-    {
-     "wl": "W",
-     "score": "92:79",
-     "opponent": "Bamberg",
-     "venue": "H",
-     "date": "07.11. 17:30",
-     "pf": 92,
-     "pa": 79
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "90:85",
+     "opponent": "Ulm",
+     "venue": "A",
+     "date": "26.12. 15:30",
+     "pf": 85,
+     "pa": 90
+    },
     {
      "wl": "L",
      "score": "73:94",
@@ -355,7 +364,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/98572a4b17ba.png",
+   "league_logo": "logos/5408e2e1f9f8.png",
    "rank": 15,
    "record": "4-8",
    "last5": [
@@ -462,8 +471,8 @@
    "logo": "logos/4972130fd0b4.png",
    "league": "BNXT lyga",
    "league_logo": "logos/f0a5f6fa9273.png",
-   "rank": 5,
-   "record": "7-4",
+   "rank": 3,
+   "record": "8-4",
    "last5": [
     {
      "wl": "L",
@@ -523,8 +532,8 @@
     }
    ],
    "next": {
-    "date": "26.12. 19:30",
-    "opponent": "Den Bosch"
+    "date": "09.01.2027",
+    "opponent": "Mechelen"
    },
    "note": ""
   },
@@ -712,7 +721,7 @@
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 3,
+   "rank": 4,
    "record": "8-4",
    "last5": [
     {
@@ -883,8 +892,17 @@
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
    "rank": 9,
-   "record": "6-6",
+   "record": "6-7",
    "last5": [
+    {
+     "wl": "L",
+     "score": "89:85",
+     "opponent": "Roanne",
+     "venue": "A",
+     "date": "26.12. 17:30",
+     "pf": 85,
+     "pa": 89
+    },
     {
      "wl": "L",
      "score": "105:85",
@@ -916,6 +934,15 @@
    "games": [
     {
      "wl": "L",
+     "score": "89:85",
+     "opponent": "Roanne",
+     "venue": "A",
+     "date": "26.12. 17:30",
+     "pf": 85,
+     "pa": 89
+    },
+    {
+     "wl": "L",
      "score": "105:85",
      "opponent": "Pau-Orthez",
      "venue": "A",
@@ -943,8 +970,8 @@
     }
    ],
    "next": {
-    "date": "26.12. 17:30",
-    "opponent": "Roanne"
+    "date": "28.12. 17:30",
+    "opponent": "Lyon-Villeurbanne"
    },
    "note": ""
   },
@@ -1069,7 +1096,7 @@
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 14,
+   "rank": 15,
    "record": "4-8",
    "last5": [
     {
@@ -1301,9 +1328,18 @@
    "logo": "logos/699f15dab77c.png",
    "league": "LNB",
    "league_logo": "logos/c611aab280e5.png",
-   "rank": 10,
-   "record": "4-8",
+   "rank": 11,
+   "record": "4-9",
    "last5": [
+    {
+     "wl": "L",
+     "score": "80:72",
+     "opponent": "Strasbourg",
+     "venue": "A",
+     "date": "26.12. 16:30",
+     "pf": 72,
+     "pa": 80
+    },
     {
      "wl": "L",
      "score": "93:87",
@@ -1333,6 +1369,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "80:72",
+     "opponent": "Strasbourg",
+     "venue": "A",
+     "date": "26.12. 16:30",
+     "pf": 72,
+     "pa": 80
+    },
     {
      "wl": "L",
      "score": "93:87",
@@ -1488,7 +1533,7 @@
    "logo": "logos/810b4f64625d.png",
    "league": "Superliga",
    "league_logo": "logos/7647d2406035.png",
-   "rank": 1,
+   "rank": 3,
    "record": "10-3",
    "last5": [
     {
@@ -1604,7 +1649,7 @@
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 4,
+   "rank": 7,
    "record": "8-3",
    "last5": [
     {
