@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-26 09:28",
+ "updated": "2026-12-26 17:23",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -114,8 +114,8 @@
     }
    ],
    "next": {
-    "date": "26.12. 15:30",
-    "opponent": "Ulm"
+    "date": "29.12. 17:30",
+    "opponent": "Syntainics MBC"
    },
    "note": ""
   },
@@ -533,9 +533,18 @@
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 6,
-   "record": "6-6",
+   "rank": 7,
+   "record": "6-7",
    "last5": [
+    {
+     "wl": "L",
+     "score": "101:87",
+     "opponent": "Besiktas",
+     "venue": "A",
+     "date": "26.12. 15:00",
+     "pf": 87,
+     "pa": 101
+    },
     {
      "wl": "W",
      "score": "80:78",
@@ -571,18 +580,18 @@
      "date": "21.11. 15:00",
      "pf": 78,
      "pa": 114
-    },
-    {
-     "wl": "W",
-     "score": "82:81",
-     "opponent": "Galatasaray",
-     "venue": "H",
-     "date": "14.11. 15:00",
-     "pf": 82,
-     "pa": 81
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "101:87",
+     "opponent": "Besiktas",
+     "venue": "A",
+     "date": "26.12. 15:00",
+     "pf": 87,
+     "pa": 101
+    },
     {
      "wl": "W",
      "score": "80:78",
@@ -636,11 +645,65 @@
      "date": "07.11. 12:30",
      "pf": 82,
      "pa": 94
+    },
+    {
+     "wl": "L",
+     "score": "83:89",
+     "opponent": "Trabzonspor",
+     "venue": "H",
+     "date": "31.10. 12:30",
+     "pf": 83,
+     "pa": 89
+    },
+    {
+     "wl": "L",
+     "score": "93:77",
+     "opponent": "Anadolu Efes",
+     "venue": "A",
+     "date": "25.10. 10:00",
+     "pf": 77,
+     "pa": 93
+    },
+    {
+     "wl": "L",
+     "score": "69:71",
+     "opponent": "Tofas",
+     "venue": "H",
+     "date": "17.10. 15:00",
+     "pf": 69,
+     "pa": 71
+    },
+    {
+     "wl": "W",
+     "score": "90:91",
+     "opponent": "Petkim Spor",
+     "venue": "A",
+     "date": "10.10. 12:30",
+     "pf": 91,
+     "pa": 90
+    },
+    {
+     "wl": "L",
+     "score": "85:84",
+     "opponent": "Fenerbahce",
+     "venue": "A",
+     "date": "04.10. 12:30",
+     "pf": 84,
+     "pa": 85
+    },
+    {
+     "wl": "W",
+     "score": "88:79",
+     "opponent": "Esenler Erokspor",
+     "venue": "H",
+     "date": "28.09. 16:00",
+     "pf": 88,
+     "pa": 79
     }
    ],
    "next": {
-    "date": "26.12. 15:00",
-    "opponent": "Besiktas"
+    "date": "01.01.2027",
+    "opponent": "Bordo Bandirma"
    },
    "note": ""
   },
@@ -649,9 +712,18 @@
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 4,
-   "record": "8-3",
+   "rank": 3,
+   "record": "8-4",
    "last5": [
+    {
+     "wl": "L",
+     "score": "111:81",
+     "opponent": "Zielona Gora",
+     "venue": "A",
+     "date": "26.12. 11:30",
+     "pf": 81,
+     "pa": 111
+    },
     {
      "wl": "L",
      "score": "91:73",
@@ -687,18 +759,18 @@
      "date": "21.11. 16:30",
      "pf": 80,
      "pa": 97
-    },
-    {
-     "wl": "W",
-     "score": "78:85",
-     "opponent": "Legia",
-     "venue": "A",
-     "date": "14.11. 16:30",
-     "pf": 85,
-     "pa": 78
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "111:81",
+     "opponent": "Zielona Gora",
+     "venue": "A",
+     "date": "26.12. 11:30",
+     "pf": 81,
+     "pa": 111
+    },
     {
      "wl": "L",
      "score": "91:73",
@@ -752,11 +824,56 @@
      "date": "08.11. 18:15",
      "pf": 105,
      "pa": 95
+    },
+    {
+     "wl": "W",
+     "score": "86:95",
+     "opponent": "Gornik Walbrzych",
+     "venue": "A",
+     "date": "01.11. 18:00",
+     "pf": 95,
+     "pa": 86
+    },
+    {
+     "wl": "W",
+     "score": "70:54",
+     "opponent": "Lublin",
+     "venue": "H",
+     "date": "24.10. 13:00",
+     "pf": 70,
+     "pa": 54
+    },
+    {
+     "wl": "W",
+     "score": "81:91",
+     "opponent": "Trefl Sopot",
+     "venue": "A",
+     "date": "17.10. 17:00",
+     "pf": 91,
+     "pa": 81
+    },
+    {
+     "wl": "L",
+     "score": "69:82",
+     "opponent": "Slask Wroclaw",
+     "venue": "H",
+     "date": "10.10. 15:30",
+     "pf": 69,
+     "pa": 82
+    },
+    {
+     "wl": "W",
+     "score": "85:104",
+     "opponent": "Torun",
+     "venue": "A",
+     "date": "03.10. 13:00",
+     "pf": 104,
+     "pa": 85
     }
    ],
    "next": {
-    "date": "26.12. 11:30",
-    "opponent": "Zielona Gora"
+    "date": "30.12. 19:00",
+    "opponent": "Dabrowa Gornicza"
    },
    "note": ""
   },
@@ -952,7 +1069,7 @@
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 15,
+   "rank": 14,
    "record": "4-8",
    "last5": [
     {
@@ -1245,8 +1362,8 @@
     }
    ],
    "next": {
-    "date": "26.12. 16:30",
-    "opponent": "Strasbourg"
+    "date": "03.01.2027",
+    "opponent": "JL Bourg"
    },
    "note": ""
   },
@@ -1487,7 +1604,7 @@
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 5,
+   "rank": 4,
    "record": "8-3",
    "last5": [
     {
