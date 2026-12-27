@@ -1,13 +1,13 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-26 21:25",
+ "updated": "2026-12-27 04:31",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
    "name": "Trier",
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 4,
    "record": "8-4",
    "last5": [
@@ -364,7 +364,7 @@
    "name": "Wurzburg",
    "logo": "logos/d9dd2e83f54b.png",
    "league": "BBL",
-   "league_logo": "logos/5408e2e1f9f8.png",
+   "league_logo": "logos/98572a4b17ba.png",
    "rank": 15,
    "record": "4-8",
    "last5": [
@@ -475,6 +475,15 @@
    "record": "8-4",
    "last5": [
     {
+     "wl": "W",
+     "score": "96:58",
+     "opponent": "Den Bosch",
+     "venue": "H",
+     "date": "26.12. 19:30",
+     "pf": 96,
+     "pa": 58
+    },
+    {
      "wl": "L",
      "score": "92:72",
      "opponent": "Limburg",
@@ -503,6 +512,15 @@
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "96:58",
+     "opponent": "Den Bosch",
+     "venue": "H",
+     "date": "26.12. 19:30",
+     "pf": 96,
+     "pa": 58
+    },
     {
      "wl": "L",
      "score": "92:72",
