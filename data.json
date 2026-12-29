@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-29 16:57",
+ "updated": "2026-12-29 23:08",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -8,9 +8,18 @@
    "logo": "logos/3e12832eb75b.png",
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
-   "rank": 4,
-   "record": "8-4",
+   "rank": 3,
+   "record": "9-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "106:84",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "29.12. 17:30",
+     "pf": 106,
+     "pa": 84
+    },
     {
      "wl": "L",
      "score": "90:85",
@@ -46,18 +55,18 @@
      "date": "21.11. 19:00",
      "pf": 80,
      "pa": 93
-    },
-    {
-     "wl": "W",
-     "score": "85:99",
-     "opponent": "Frankfurt",
-     "venue": "A",
-     "date": "15.11. 14:00",
-     "pf": 99,
-     "pa": 85
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "106:84",
+     "opponent": "Syntainics MBC",
+     "venue": "H",
+     "date": "29.12. 17:30",
+     "pf": 106,
+     "pa": 84
+    },
     {
      "wl": "L",
      "score": "90:85",
@@ -123,8 +132,8 @@
     }
    ],
    "next": {
-    "date": "29.12. 17:30",
-    "opponent": "Syntainics MBC"
+    "date": "02.01.2027",
+    "opponent": "Wurzburg"
    },
    "note": ""
   },
@@ -393,8 +402,17 @@
    "league": "BBL",
    "league_logo": "logos/98572a4b17ba.png",
    "rank": 14,
-   "record": "5-8",
+   "record": "5-9",
    "last5": [
+    {
+     "wl": "L",
+     "score": "83:85",
+     "opponent": "Jena",
+     "venue": "H",
+     "date": "29.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
     {
      "wl": "W",
      "score": "81:96",
@@ -412,19 +430,19 @@
      "date": "19.12. 19:00",
      "pf": 95,
      "pa": 98
-    },
-    {
-     "wl": "L",
-     "score": "88:81",
-     "opponent": "Ludwigsburg",
-     "venue": "A",
-     "date": "05.12. 17:30",
-     "pf": 81,
-     "pa": 88
     }
    ],
    "games": [
     {
+     "wl": "L",
+     "score": "83:85",
+     "opponent": "Jena",
+     "venue": "H",
+     "date": "29.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
+    {
      "wl": "W",
      "score": "81:96",
      "opponent": "Bamberg",
@@ -441,20 +459,11 @@
      "date": "19.12. 19:00",
      "pf": 95,
      "pa": 98
-    },
-    {
-     "wl": "L",
-     "score": "88:81",
-     "opponent": "Ludwigsburg",
-     "venue": "A",
-     "date": "05.12. 17:30",
-     "pf": 81,
-     "pa": 88
     }
    ],
    "next": {
-    "date": "29.12. 19:00",
-    "opponent": "Jena"
+    "date": "02.01.2027",
+    "opponent": "Trier"
    },
    "note": ""
   },
@@ -604,7 +613,7 @@
    "name": "Korfez Basket",
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 9,
    "record": "6-7",
    "last5": [
@@ -1248,7 +1257,7 @@
    "name": "Esenler Erokspor",
    "logo": "logos/c61c55f4c82f.png",
    "league": "Super Lig",
-   "league_logo": "logos/883974099325.png",
+   "league_logo": "logos/577d84baf758.png",
    "rank": 15,
    "record": "4-9",
    "last5": [
@@ -1687,7 +1696,7 @@
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 2,
+   "rank": 3,
    "record": "10-1",
    "last5": [
     {
