@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2026-12-30 13:44",
+ "updated": "2026-12-30 23:28",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -313,8 +313,17 @@
    "league": "Lat-EST lyga",
    "league_logo": "logos/f6b309e7508d.png",
    "rank": 3,
-   "record": "11-4",
+   "record": "12-4",
    "last5": [
+    {
+     "wl": "W",
+     "score": "81:87",
+     "opponent": "BC Kalev",
+     "venue": "A",
+     "date": "30.12. 17:00",
+     "pf": 87,
+     "pa": 81
+    },
     {
      "wl": "W",
      "score": "78:100",
@@ -332,29 +341,20 @@
      "date": "13.12. 15:30",
      "pf": 116,
      "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "75:71",
-     "opponent": "Rigas Zelli",
-     "venue": "A",
-     "date": "06.12. 16:00",
-     "pf": 71,
-     "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "109:108",
-     "opponent": "Ventspils",
-     "venue": "H",
-     "date": "02.12. 17:30",
-     "pf": 109,
-     "pa": 108
     }
    ],
    "games": [
     {
      "wl": "W",
+     "score": "81:87",
+     "opponent": "BC Kalev",
+     "venue": "A",
+     "date": "30.12. 17:00",
+     "pf": 87,
+     "pa": 81
+    },
+    {
+     "wl": "W",
      "score": "78:100",
      "opponent": "Keila KK",
      "venue": "A",
@@ -370,29 +370,11 @@
      "date": "13.12. 15:30",
      "pf": 116,
      "pa": 78
-    },
-    {
-     "wl": "L",
-     "score": "75:71",
-     "opponent": "Rigas Zelli",
-     "venue": "A",
-     "date": "06.12. 16:00",
-     "pf": 71,
-     "pa": 75
-    },
-    {
-     "wl": "W",
-     "score": "109:108",
-     "opponent": "Ventspils",
-     "venue": "H",
-     "date": "02.12. 17:30",
-     "pf": 109,
-     "pa": 108
     }
    ],
    "next": {
-    "date": "30.12. 17:00",
-    "opponent": "BC Kalev"
+    "date": "08.01.2027",
+    "opponent": "Rigas Juniori"
    },
    "note": ""
   },
@@ -793,9 +775,18 @@
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 6,
-   "record": "8-4",
+   "rank": 5,
+   "record": "8-5",
    "last5": [
+    {
+     "wl": "L",
+     "score": "85:83",
+     "opponent": "Dabrowa Gornicza",
+     "venue": "A",
+     "date": "30.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "111:81",
@@ -831,18 +822,18 @@
      "date": "05.12. 14:00",
      "pf": 107,
      "pa": 74
-    },
-    {
-     "wl": "L",
-     "score": "80:97",
-     "opponent": "Anwil Wloclawek",
-     "venue": "H",
-     "date": "21.11. 16:30",
-     "pf": 80,
-     "pa": 97
     }
    ],
    "games": [
+    {
+     "wl": "L",
+     "score": "85:83",
+     "opponent": "Dabrowa Gornicza",
+     "venue": "A",
+     "date": "30.12. 19:00",
+     "pf": 83,
+     "pa": 85
+    },
     {
      "wl": "L",
      "score": "111:81",
@@ -953,8 +944,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 19:00",
-    "opponent": "Dabrowa Gornicza"
+    "date": "03.01.2027",
+    "opponent": "Bydgoszcz"
    },
    "note": ""
   },
@@ -1070,9 +1061,18 @@
    "logo": "logos/e60bb7e16918.png",
    "league": "ACB",
    "league_logo": "logos/c68ff65a02e9.png",
-   "rank": 8,
-   "record": "8-6",
+   "rank": 6,
+   "record": "9-6",
    "last5": [
+    {
+     "wl": "W",
+     "score": "93:82",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "30.12. 18:30",
+     "pf": 93,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "92:97",
@@ -1108,18 +1108,18 @@
      "date": "11.12. 19:00",
      "pf": 101,
      "pa": 99
-    },
-    {
-     "wl": "W",
-     "score": "91:84",
-     "opponent": "Barcelona",
-     "venue": "H",
-     "date": "06.12. 11:00",
-     "pf": 91,
-     "pa": 84
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "93:82",
+     "opponent": "MoraBanc Andorra",
+     "venue": "H",
+     "date": "30.12. 18:30",
+     "pf": 93,
+     "pa": 82
+    },
     {
      "wl": "L",
      "score": "92:97",
@@ -1248,8 +1248,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 18:30",
-    "opponent": "MoraBanc Andorra"
+    "date": "03.01.2027",
+    "opponent": "Forca Lleida"
    },
    "note": ""
   },
@@ -1696,9 +1696,18 @@
    "logo": "logos/a35e878e80a3.png",
    "league": "LPB",
    "league_logo": "logos/b924ca13583e.png",
-   "rank": 3,
-   "record": "10-1",
+   "rank": 2,
+   "record": "11-1",
    "last5": [
+    {
+     "wl": "W",
+     "score": "88:92",
+     "opponent": "Sporting CP",
+     "venue": "A",
+     "date": "30.12. 19:30",
+     "pf": 92,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "89:71",
@@ -1734,18 +1743,18 @@
      "date": "22.11. 15:00",
      "pf": 88,
      "pa": 85
-    },
-    {
-     "wl": "W",
-     "score": "69:62",
-     "opponent": "CAB Madeira",
-     "venue": "H",
-     "date": "14.11. 16:00",
-     "pf": 69,
-     "pa": 62
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "88:92",
+     "opponent": "Sporting CP",
+     "venue": "A",
+     "date": "30.12. 19:30",
+     "pf": 92,
+     "pa": 88
+    },
     {
      "wl": "W",
      "score": "89:71",
@@ -1799,11 +1808,56 @@
      "date": "07.11. 15:00",
      "pf": 112,
      "pa": 78
+    },
+    {
+     "wl": "W",
+     "score": "72:86",
+     "opponent": "Portimonense",
+     "venue": "A",
+     "date": "31.10. 18:00",
+     "pf": 86,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "72:89",
+     "opponent": "CA Queluz",
+     "venue": "A",
+     "date": "24.10. 19:15",
+     "pf": 89,
+     "pa": 72
+    },
+    {
+     "wl": "W",
+     "score": "92:67",
+     "opponent": "Oliveirense",
+     "venue": "H",
+     "date": "17.10. 16:00",
+     "pf": 92,
+     "pa": 67
+    },
+    {
+     "wl": "L",
+     "score": "93:86",
+     "opponent": "FC Porto",
+     "venue": "A",
+     "date": "11.10. 14:00",
+     "pf": 86,
+     "pa": 93
+    },
+    {
+     "wl": "W",
+     "score": "84:71",
+     "opponent": "Sporting CP",
+     "venue": "H",
+     "date": "03.10. 16:00",
+     "pf": 84,
+     "pa": 71
     }
    ],
    "next": {
-    "date": "30.12. 19:30",
-    "opponent": "Sporting CP"
+    "date": "09.01.2027",
+    "opponent": "FC Porto"
    },
    "note": ""
   },
@@ -2000,9 +2054,18 @@
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
    "league_logo": "logos/e38c6600f3ac.png",
-   "rank": 3,
-   "record": "9-3",
+   "rank": 2,
+   "record": "10-3",
    "last5": [
+    {
+     "wl": "W",
+     "score": "103:68",
+     "opponent": "GTK Gliwice",
+     "venue": "H",
+     "date": "30.12. 18:00",
+     "pf": 103,
+     "pa": 68
+    },
     {
      "wl": "W",
      "score": "76:88",
@@ -2038,18 +2101,18 @@
      "date": "05.12. 16:30",
      "pf": 100,
      "pa": 115
-    },
-    {
-     "wl": "W",
-     "score": "83:96",
-     "opponent": "Zielona Gora",
-     "venue": "A",
-     "date": "22.11. 11:30",
-     "pf": 96,
-     "pa": 83
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "103:68",
+     "opponent": "GTK Gliwice",
+     "venue": "H",
+     "date": "30.12. 18:00",
+     "pf": 103,
+     "pa": 68
+    },
     {
      "wl": "W",
      "score": "76:88",
@@ -2160,8 +2223,8 @@
     }
    ],
    "next": {
-    "date": "30.12. 18:00",
-    "opponent": "GTK Gliwice"
+    "date": "02.01.2027",
+    "opponent": "Torun"
    },
    "note": ""
   }
