@@ -1,6 +1,6 @@
 {
  "title": "FIBA Europe Cup 2026-2027",
- "updated": "2027-01-01 14:37",
+ "updated": "2027-01-01 21:36",
  "comp_logo": "logos/3b5de720f639.png",
  "teams": [
   {
@@ -453,7 +453,7 @@
    "name": "Bakken Bears",
    "logo": "logos/50d68c9585bb.png",
    "league": "Basketligaen",
-   "league_logo": "logos/9a891855be95.png",
+   "league_logo": "logos/40f2ae364ba9.png",
    "rank": 3,
    "record": "11-1",
    "last5": [
@@ -596,9 +596,18 @@
    "logo": "logos/c52bb81fa7a0.png",
    "league": "Super Lig",
    "league_logo": "logos/883974099325.png",
-   "rank": 9,
-   "record": "6-7",
+   "rank": 6,
+   "record": "7-7",
    "last5": [
+    {
+     "wl": "W",
+     "score": "88:77",
+     "opponent": "Bordo Bandirma",
+     "venue": "H",
+     "date": "01.01. 16:00",
+     "pf": 88,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "101:87",
@@ -634,18 +643,18 @@
      "date": "06.12.2026",
      "pf": 94,
      "pa": 89
-    },
-    {
-     "wl": "L",
-     "score": "114:78",
-     "opponent": "Bahcesehir Kol.",
-     "venue": "A",
-     "date": "21.11.2026",
-     "pf": 78,
-     "pa": 114
     }
    ],
    "games": [
+    {
+     "wl": "W",
+     "score": "88:77",
+     "opponent": "Bordo Bandirma",
+     "venue": "H",
+     "date": "01.01. 16:00",
+     "pf": 88,
+     "pa": 77
+    },
     {
      "wl": "L",
      "score": "101:87",
@@ -765,8 +774,8 @@
     }
    ],
    "next": {
-    "date": "01.01. 16:00",
-    "opponent": "Bordo Bandirma"
+    "date": "10.01. 12:30",
+    "opponent": "Denizli Basket"
    },
    "note": ""
   },
@@ -774,7 +783,7 @@
    "name": "Szczecin",
    "logo": "logos/bd54673783cb.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 5,
    "record": "8-5",
    "last5": [
@@ -2053,7 +2062,7 @@
    "name": "Dziki Warszawa",
    "logo": "logos/85c8570786fd.png",
    "league": "Basket Liga",
-   "league_logo": "logos/11d67384a2ea.png",
+   "league_logo": "logos/e38c6600f3ac.png",
    "rank": 2,
    "record": "10-3",
    "last5": [
